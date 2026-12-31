@@ -1,0 +1,142 @@
+﻿VGrab 0.10.24 for Windows 11
+==============================
+
+You need
+--------
+- Git Bash, to run the install script: https://git-scm.com/download/win
+- ffmpeg, to join picture and sound: https://ffmpeg.org
+  It is a separate program and is not included.
+
+Install
+-------
+1. Extract all of this zip.
+2. Open the folder VGrab it makes and copy ffmpeg.exe into it, beside
+   install.sh.
+3. Open Git Bash in that folder and type:   bash install.sh
+
+VGrab is installed for you only, without administrator rights, in
+C:\Users\<you>\Apps\VGrab. Its button appears on the taskbar, left of
+the Start button. Click it to open. Right-click it for "Start with
+Windows".
+
+install.sh asks whether you want a VGrab shortcut on your desktop. It
+opens VGrab again after you quit it or turn it off.
+
+You can delete the extracted folder afterwards. Everything you need later,
+update.sh and uninstall.sh too, is in C:\Users\<you>\Apps\VGrab.
+
+Update
+------
+1. Download the new zip and leave it in Downloads. Do not extract it.
+2. Open C:\Users\<you>\Apps\VGrab, right-click an empty spot, choose
+   "Open Git Bash here" and type:   bash update.sh
+
+The files in that folder are replaced; no folder is added. Your settings,
+download list, ffmpeg.exe and videos stay. The first line of this file says
+which version you have. Is the zip somewhere else? Then type:
+   bash update.sh "D:\Folder\VGrab-1.2.3-windows.zip"
+
+install.sh from a newer zip works too. It sees that VGrab is there and asks
+whether to update it. If you say no, it asks whether to erase your settings
+and download list and install it as new. Your videos stay.
+
+The button
+----------
+You can drag the button to any free part of the taskbar. It remembers the
+place. Right-click it and choose "Move back to its usual place" to undo that.
+To put it in front of Monitor Panel, you need Monitor Panel 0.2.1 or later.
+
+Browser add-on (optional), after installing:   bash install-browser-addon.sh
+Click its button in the browser and VGrab finds the video. It asks which browser
+you use and prints the steps for it.
+
+In the browser, two settings are usually off and need to be switched on by
+you. See: READ ME - Browser extension.txt
+
+Remove:   bash uninstall.sh
+Your downloaded videos are never touched.
+
+If Windows Security blocks VGrab
+---------------------------------
+Windows Defender flagged an earlier version (0.10.10) as
+Trojan:Win32/Bearfoos.A!ml, and may flag this one too. We believe that is a
+mistake, but it is not proven.
+
+Only allow it if you downloaded VGrab from this GitHub:
+   https://github.com/paulkdev-1
+If you got it anywhere else, or are not sure, leave it blocked. You can
+have the zip checked first, for example at https://www.virustotal.com
+
+TRY THIS FIRST, in Windows Security > Virus & threat protection:
+1. Protection history: open the entry for vgrab-app.exe,
+   then Actions > Restore.
+2. Manage settings > Add or remove exclusions > Add an exclusion > File.
+   Pick vgrab-app.exe in the folder it was restored to.
+3. Run install.sh again, or click the VGrab button if it was already
+   installed. If Windows then blocks the installed copy, do the same for
+   C:\Users\<you>\Apps\VGrab\vgrab-app.exe
+
+ONLY IF THAT DOES NOT WORK, tell Windows not to scan VGrab's folder:
+1. Make the folder C:\Users\<you>\Apps\VGrab if it is not there yet.
+2. In the same place, choose Folder instead of File, and pick that folder.
+3. Make a folder named setup inside it, extract the whole zip there, and
+   run install.sh from there. You can delete setup afterwards.
+
+Do not choose "File type" or "Process". Windows no longer checks what you
+exclude, so do not save downloads in that folder.
+
+Good to know
+------------
+- Windows may warn that the program is from an unknown publisher,
+  because it is not signed.
+- If VGrab cannot reach the internet, check that your firewall is not
+  blocking vgrab-app.exe.
+- While VGrab records, your PC does not go to sleep by itself.
+- Some sites give a video only to their own page. VGrab then records it
+  while the page plays it, out of sight. That takes as long as the video.
+- Changed your mind? While VGrab searches, or shows what it found, the Find
+  button is a Cancel button. It stops the search and clears the screen.
+  Downloads and recordings go on.
+- Wrong video found, or only in a low quality? Press Record instead at the
+  bottom of Find. VGrab then shows the qualities the page itself has.
+- Does the site offer several qualities? VGrab shows them in Find, before
+  anything goes to Downloads. Click one, then press Start recording. If the
+  site does not play that one, nothing is recorded: VGrab says so, and
+  "Choose another quality" brings you back to the choice.
+- Adverts: while the site shows one, the recording waits, up to 5 minutes
+  each time. It goes on from the same second when your video is back, and the
+  parts are joined into one file. An advert that is part of the video itself
+  stays in.
+- If a recording stops on the way, the part so far is saved as a file you can
+  play, with the time it stopped at in its name. Downloads says where it is.
+- Known problem: on some sites the sound can drop out after the site stops the
+  video for an advert, until the next part starts. Check a recording before
+  you rely on it.
+- Clear finished takes finished downloads off the list. They also leave it by
+  themselves after 24 hours. Your videos stay in your folder.
+- It refuses copy-protected video and live broadcasts, and does not work
+  on every site.
+
+Agreement to use
+----------------
+Make sure you have permission before you download or copy a video that is
+protected by copyright or licensed. VGrab may not be used for criminal
+activity. You are responsible for what you do with it; we are not
+responsible for misuse. The full terms are in LICENSE.txt.
+
+Found a bug? Please report it on the page where you got VGrab.
+
+COMING FROM VTRACE
+------------------
+VGrab was called VTrace up to 0.10.23, and VidTrace up to 0.10.12. Extract
+this zip once and run   bash install.sh   in the folder VGrab. It copies your
+settings, download list and ffmpeg.exe, and asks whether to remove the old
+program. Your videos stay.
+
+Three things are up to you:
+- Browser button: remove "VTrace Link" in your browser and add the new one:
+    bash install-browser-addon.sh
+- Firewall: allow vgrab-app.exe and vgrab.exe if yours asks for each program.
+- Windows Security: if you had to allow VTrace there, Windows sees VGrab as a
+  new program. Remove the old exception, and only add a new one if VGrab is
+  blocked.

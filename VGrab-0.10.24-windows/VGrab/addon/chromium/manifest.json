@@ -1,0 +1,29 @@
+{
+  "name": "VGrab Link",
+  "version": "0.10.24",
+  "description": "Click the button to send the page you are looking at to VGrab, which opens and finds the video. It does nothing until you click.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "nativeMessaging"
+  ],
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy1mccfJ7vHDyiG/ANNrFkuZMdDOGUN57w0tZrBxUT/s6y3WVVqHS40qWiKtDCuoiYSxiHc/m21AsYdXHpR3u+z4efjwqFS055CDSPUqf0/5ffG3P7DcUrg68TA71VLZi8YJq1w02bIc9Qo2hf1rNrRAxu0vExLOXR/qjfFot4CuVJpimavy3l8qY7pVgs65KuGlIEScHShY0oAaT4G/C3mjQ4Sly+SrLTIF+lfyrVX50tfIr7hXnTdZm5fRfHsu73P3XuNQIdv+coVwBGffxKo0T1ADuTRxmA/PA/J1CcRhTOnBSaPEOTnOlav6vq8R1XaLliqhjBJOhaOHAPj4b6QIDAQAB",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Find the video on this page with VGrab",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}

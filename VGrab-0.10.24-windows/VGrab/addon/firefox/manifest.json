@@ -1,0 +1,43 @@
+{
+  "name": "VGrab Link",
+  "version": "0.10.24",
+  "description": "Click the button to send the page you are looking at to VGrab, which opens and finds the video. It does nothing until you click.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "nativeMessaging"
+  ],
+  "manifest_version": 2,
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "Find the video on this page with VGrab",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_area": "navbar"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "link@vgrab.app",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "browsingActivity"
+        ]
+      }
+    }
+  }
+}

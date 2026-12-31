@@ -1,0 +1,46 @@
+VGrab Link: the browser extension
+====================================
+
+What it does
+------------
+Click its button on a page with a video. VGrab opens and looks for the
+video on that page. It does nothing until you click.
+
+Install it:   bash install-browser-addon.sh   (after install.sh)
+
+
+SWITCH THESE ON: they are usually off
+-------------------------------------
+A browser does not let VGrab do this for you.
+
+Firefox
+1. Open the menu (three lines, top right), then "Extensions and themes",
+   then "Extensions".
+2. Next to VGrab Link, click the three dots, then "Manage".
+3. "Run in Private Windows": choose Allow.
+   Needed for private windows, and when Firefox is set to always use them.
+4. "Run on sites with restrictions": choose Allow.
+   Firefox keeps extensions off some sites. If you do not see this setting,
+   there is nothing to change.
+
+Chrome
+1. Type  chrome://extensions  in the address bar and press Enter.
+2. Click "Details" for VGrab Link.
+3. Switch on "Allow in Incognito".
+
+Edge
+1. Type  edge://extensions  in the address bar and press Enter.
+2. Click "Details" for VGrab Link.
+3. Switch on "Allow in InPrivate".
+
+
+If the button does not work
+---------------------------
+- VGrab is turned off: a message says so. Turn it on with the VGrab
+  shortcut on your desktop, then click the button again.
+- The button shows "!": hold the mouse over it to read why.
+- The button is missing in Firefox: click the puzzle piece, then the gear
+  next to VGrab Link, then "Pin to Toolbar".
+- It is gone after Firefox was closed: Firefox removes an extension that was
+  loaded with "Load Temporary Add-on". Add it again.
+- After changing a setting, reload the page before you click the button.

@@ -1,0 +1,52 @@
+If Windows Defender blocks VGrab
+===================================
+
+What you may see
+----------------
+- Windows says it found a threat, for example Trojan:Win32/Bearfoos.A!ml.
+- vgrab-app.exe disappears, or VGrab does not open.
+
+Why
+---
+VGrab is new and not signed, so Windows can take it for something harmful
+by mistake. We believe that is what happens here, but it is not proven.
+
+Only allow it if you downloaded VGrab from this GitHub page:
+   https://github.com/paulkdev-1
+If you got it anywhere else, or are not sure, leave it blocked.
+
+
+TRY THIS FIRST: allow only the file
+-----------------------------------
+1. Open the Start menu, type Windows Security and open it.
+2. Click "Virus & threat protection", then "Protection history".
+3. Open the entry for vgrab-app.exe, then Actions > Restore.
+4. Go back to "Virus & threat protection". Under "Virus & threat protection
+   settings", click "Manage settings".
+5. Scroll down and click "Add or remove exclusions", then
+   "Add an exclusion" > "File".
+6. Pick vgrab-app.exe in the folder it was restored to.
+7. Run install.sh again, or click the VGrab button if it was already
+   installed.
+
+If Windows then blocks the installed copy, do the same for this file:
+   C:\Users\<you>\Apps\VGrab\vgrab-app.exe
+
+
+ONLY IF THAT DOES NOT WORK: allow the folder
+--------------------------------------------
+1. Make this folder if it is not there yet:
+   C:\Users\<you>\Apps\VGrab
+2. Go to "Add or remove exclusions" as above, then
+   "Add an exclusion" > "Folder", and pick that folder.
+3. Make a folder named setup inside it and extract the whole zip there.
+4. Run install.sh from there. You can delete setup afterwards.
+
+
+Good to know
+------------
+- Do not choose "File type" or "Process". They are for other things.
+- Windows no longer checks what you exclude, so do not save downloads in
+  that folder.
+- To undo it: open "Add or remove exclusions", click the entry, then Remove.
+- <you> is your Windows user name.

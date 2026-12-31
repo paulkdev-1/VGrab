@@ -1,0 +1,43 @@
+VGrab Licence
+================
+
+Copyright (c) 2026 the VGrab author. All rights reserved.
+
+1. Free to use
+   You may download VGrab and use it, for yourself or at work, at no
+   cost.
+
+2. What you may not do
+   Without written permission from the author you may not:
+   - change, adapt or translate VGrab or any part of its code;
+   - sell VGrab, rent it out, or charge for access to it;
+   - copy, re-publish or redistribute VGrab or any part of its code,
+     whether changed or unchanged;
+   - remove or alter this licence or any copyright notice.
+   Reading the source code where the author has published it is allowed.
+   That does not give you any of the rights above.
+
+3. No warranty, no liability
+   VGrab is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a
+   particular purpose and non-infringement. To the fullest extent the law
+   allows, the author is not liable for any claim, damage, loss of data
+   or other loss arising from VGrab or from its use, however caused.
+
+4. Your responsibility
+   You are responsible for how you use VGrab. Whether you may keep a
+   copy of a given video depends on the terms of the site it comes from
+   and on the copyright of the video. VGrab does not break copy
+   protection and must not be used to try.
+
+5. Problems
+   If you find a bug, please report it to the author through the project
+   page where you got VGrab.
+
+6. Other people's work
+   VGrab includes work by others under their own licences. Their
+   notices are in the file "OTHER LICENSES.txt". Those licences apply to
+   those parts and are not changed by this one.
+
+7. Ending
+   These permissions end automatically if you break these terms.
